@@ -1,0 +1,17 @@
+[project]
+name = "moccasin_project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "eth-utils>=5.3.1",
+    "moccasin>=0.4.2",
+    "titanoboa>=0.2.7",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.140.2",
+    "pytest>=8.4.2",
+]
